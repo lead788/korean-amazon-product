@@ -1,0 +1,53 @@
+{
+  "name": "korean-amazon-product",
+  "version": "1.0.0",
+  "description": "아마존 상품의 제목·가격·평점 등 정보를 조회하는 Node.js 라이브러리(비공식) | Unofficial client for Amazon product details such as title, price and rating.",
+  "keywords": [
+    "korean",
+    "korea",
+    "amazon",
+    "amazon-product",
+    "price-tracking",
+    "아마존",
+    "아마존상품",
+    "해외직구",
+    "가격비교",
+    "상품정보",
+    "직구가격",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/amazon_product?utm_source=npm&utm_medium=lib&utm_campaign=korean-amazon-product",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-amazon-product.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-amazon-product/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}

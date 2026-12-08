@@ -1,6 +1,6 @@
 {
   "name": "korean-amazon-product",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "아마존 상품의 제목·가격·평점 등 정보를 조회하는 Node.js 라이브러리(비공식) | Unofficial client for Amazon product details such as title, price and rating.",
   "keywords": [
     "korean",
